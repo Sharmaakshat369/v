@@ -1,0 +1,49 @@
+STARTUP BETA — PITCH DECK
+Company: QuantaFlow Analytics
+"Real-Time Business Intelligence for the Modern Enterprise"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SLIDE 1: THE PROBLEM
+Business teams waste 3+ hours daily waiting for BI reports from overloaded data teams.
+Traditional dashboards are static — by the time a report is ready, the decision moment has passed.
+The modern enterprise needs intelligence in real-time, not retrospective.
+
+SLIDE 2: OUR SOLUTION
+QuantaFlow is a B2B SaaS real-time analytics platform. Business users ask questions in plain 
+English ("What were our top 5 SKUs by revenue in the last 4 hours?") and get live answers
+from their connected databases — no SQL, no data team required.
+
+Stack: Java (backend), Python (ML analytics), React (frontend)
+Infrastructure: Azure East Asia + South India (dual region)
+
+SLIDE 3: TRACTION — [INTENTIONAL PLANTED CONTRADICTION HERE]
+Business Model: Monthly + Annual SaaS subscriptions
+ARR (As of December 2025): $2,000,000 USD ← [PLANTED LIE — CSV shows ~$500K]
+Revenue Growth (YoY): 85% growth
+Enterprise Customers: 8 paying enterprise clients
+Average Contract Value (ACV): $250,000/year ← [INCONSISTENT WITH ACTUAL CSV DATA]
+
+Customer Names (with permission):
+- IndusInd Bank (Analytics dashboard pilot — upgraded to full contract Q4 2025)
+- Marico Limited (Supply chain insights module)
+- A Tier-1 NBFC (NDA bound)
+
+SLIDE 4: TECHNOLOGY & COMPLIANCE
+Stack: Java 17 Spring Boot, Python 3.10 (Pandas, scikit-learn), TypeScript React
+Certifications: "Working towards ISO 27001 certification — expected Q3 2026"
+Infrastructure Costs: As a percentage of revenue: approximately 11%
+No patents filed (core IP is in proprietary query optimization algorithm)
+
+SLIDE 5: THE ASK
+Seeking: $5M Series A
+Use of Funds:
+- 50% Engineering (scale the query engine)
+- 30% Sales
+- 20% Operations
+
+Founding Team:
+- Karan Joshi (CEO) — MBA IIM Ahmedabad, 6 years in enterprise software sales
+- Vijay Rao (CTO) — Ex-Flipkart Data Infrastructure Lead
+┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

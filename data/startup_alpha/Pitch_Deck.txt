@@ -1,0 +1,60 @@
+STARTUP ALPHA — PITCH DECK
+Company: DataSync AI
+"The AI-Native Enterprise Data Integration Platform"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[NOTE FOR HACKATHON PARTICIPANTS]
+This is the TEXT SOURCE for Startup_Alpha_Data_Room/Pitch_Deck.pdf
+Convert to PDF. Use 5 slides as described below.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SLIDE 1: THE PROBLEM
+Enterprise data is siloed across 12+ tools. Data teams spend 60% of time on manual ETL pipelines.
+"Every enterprise we talk to is drowning in data connectors. They have Salesforce, SAP, 
+Snowflake, and 40 other tools that don't talk to each other." — CTO, $500M manufacturing firm
+Market Size: $22 Billion (Global Enterprise Integration Market, 2025)
+
+SLIDE 2: OUR SOLUTION
+DataSync AI is a B2B SaaS platform that uses AI agents to auto-generate and maintain ETL 
+pipelines from natural language descriptions. Built on Python with a TypeScript frontend.
+
+Key Product Features:
+- "Describe It" Pipeline Builder: Type "Connect Salesforce to Snowflake, refresh every 6 hours"
+  and the AI builds, tests, and deploys the pipeline automatically.
+- Anomaly Detection Agent: Monitors all active pipelines and alerts when data quality drops.
+- Compliance Layer: GDPR and DPDPA compliant by default.
+
+SLIDE 3: TRACTION & BUSINESS MODEL
+Business Model: Annual subscription, per-seat pricing ($200–$800/seat/year)
+ARR (As of December 2025): $1.4 Million USD
+Revenue Growth (YoY): 68% growth from $830K (FY2024) to $1.4M (FY2025)
+Enterprise Customers: 11 paying enterprise clients (NOT pilots)
+Average Contract Value (ACV): $127,000/year
+
+Notable Customers (we can name-drop):
+- A top-5 Indian private bank (NDA bound, name withheld)
+- Zomato Corporate (data team tooling contract)
+- 2 mid-sized manufacturing companies in Pune
+
+SLIDE 4: TECHNOLOGY & IP
+Stack: Python (backend), TypeScript/React (frontend), Go (data pipeline engine)
+Infrastructure: AWS Mumbai (primary), GCP Asia-Pacific (DR)
+Security: ISO 27001 Certified (Certificate No. DS-27001-2025-0441, renewed Nov 2025)
+Infrastructure costs: 14% of revenue (well within efficiency benchmarks)
+Patent: Filed "Adaptive Schema Inference for Dynamic ETL Generation" — IN-2025-MH-99102
+
+SLIDE 5: THE ASK & USE OF FUNDS
+Seeking: $4.5M Series A investment
+Use of Funds:
+- 45% — Sales & Marketing (3 enterprise AEs + 2 SDRs)
+- 30% — Engineering (4 backend engineers, expand pipeline engine)
+- 15% — Infrastructure Scaling (move to multi-region)
+- 10% — Working Capital & Compliance (SOC2 Type II audit in progress)
+
+Projected ARR by End 2026: $3.2M (2.3x growth with capital injection)
+Path to EBITDA Positive: Q3 2027
+
+Founding Team:
+- Rohan Kapoor (CEO) — Previously co-founded LogiQ (acquired by Infosys 2022)
+- Sneha Verma (CTO) — Ex-Principal Engineer, Atlassian Sydney
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
